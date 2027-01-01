@@ -1,0 +1,20 @@
+{
+  "_id": "6720f3b891b2c3d4e5f60401",
+  "fullName": "Nurlan Bekov",
+  "phone": "+77024441122",
+  "vehicleType": "scooter",
+  "status": "delivering",
+  "currentLocation": {
+    "type": "Point",
+    "coordinates": [
+      71.422,
+      51.115
+    ]
+  },
+  "activeOrderId": "6720f3b891b2c3d4e5f60501",
+  "stats": {
+    "ratingAvg": 4.9,
+    "completedDeliveries": 845
+  },
+  "lastLocationUpdate": "2026-12-28T18:42:10Z"
+}

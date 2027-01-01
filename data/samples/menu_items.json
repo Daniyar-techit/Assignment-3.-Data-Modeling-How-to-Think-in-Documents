@@ -1,0 +1,21 @@
+{
+  "_id": "6720f3b891b2c3d4e5f60201",
+  "restaurantId": "6720f3b891b2c3d4e5f60101",
+  "restaurant": {
+    "_id": "6720f3b891b2c3d4e5f60101",
+    "name": "Qazan & Nan",
+    "isOpen": true
+  },
+  "name": "Beshbarmak Classic (Horse & Beef)",
+  "category": "Main Courses",
+  "description": "Traditional hand-rolled dough with tender horse meat, beef, onions, and sorpa.",
+  "priceKzt": 4800,
+  "weightGrams": 450,
+  "isAvailable": true,
+  "tags": [
+    "bestseller",
+    "halal",
+    "hot"
+  ],
+  "updatedAt": "2026-12-18T11:15:00Z"
+}

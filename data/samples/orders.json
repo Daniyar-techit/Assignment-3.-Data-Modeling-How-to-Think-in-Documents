@@ -1,0 +1,79 @@
+{
+  "_id": "6720f3b891b2c3d4e5f60501",
+  "orderNumber": "ORD-2026-10482",
+  "customer": {
+    "_id": "6720f3b891b2c3d4e5f60301",
+    "fullName": "Aigerim Suleimenova",
+    "phone": "+77015559876"
+  },
+  "restaurant": {
+    "_id": "6720f3b891b2c3d4e5f60101",
+    "name": "Qazan & Nan",
+    "address": "Mangilik El Ave, 38"
+  },
+  "courier": {
+    "_id": "6720f3b891b2c3d4e5f60401",
+    "fullName": "Nurlan Bekov",
+    "phone": "+77024441122"
+  },
+  "deliveryAddress": {
+    "street": "Kabanbay Batyr Ave, 15, apt 42",
+    "district": "Esil",
+    "coordinates": {
+      "type": "Point",
+      "coordinates": [
+        71.4189,
+        51.1282
+      ]
+    }
+  },
+  "items": [
+    {
+      "menuItemId": "6720f3b891b2c3d4e5f60201",
+      "name": "Beshbarmak Classic (Horse & Beef)",
+      "unitPriceKzt": 4800,
+      "quantity": 1,
+      "lineTotalKzt": 4800
+    },
+    {
+      "menuItemId": "6720f3b891b2c3d4e5f60209",
+      "name": "Baursaks (8 pcs)",
+      "unitPriceKzt": 1200,
+      "quantity": 1,
+      "lineTotalKzt": 1200
+    }
+  ],
+  "pricing": {
+    "subtotalKzt": 6000,
+    "deliveryFeeKzt": 600,
+    "discountKzt": 0,
+    "totalKzt": 6600
+  },
+  "paymentMethod": "card",
+  "paymentStatus": "paid",
+  "status": "on_the_way",
+  "statusHistory": [
+    {
+      "status": "placed",
+      "at": "2026-12-28T18:10:00Z"
+    },
+    {
+      "status": "confirmed",
+      "at": "2026-12-28T18:12:00Z"
+    },
+    {
+      "status": "preparing",
+      "at": "2026-12-28T18:15:00Z"
+    },
+    {
+      "status": "picked_up",
+      "at": "2026-12-28T18:36:00Z"
+    },
+    {
+      "status": "on_the_way",
+      "at": "2026-12-28T18:38:00Z"
+    }
+  ],
+  "createdAt": "2026-12-28T18:10:00Z",
+  "updatedAt": "2026-12-28T18:38:00Z"
+}

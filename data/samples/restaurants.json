@@ -1,0 +1,33 @@
+{
+  "_id": "6720f3b891b2c3d4e5f60101",
+  "name": "Qazan & Nan",
+  "slug": "qazan-nan-astana",
+  "cuisine": [
+    "Kazakh",
+    "Central Asian"
+  ],
+  "address": {
+    "city": "Astana",
+    "district": "Esil",
+    "street": "Mangilik El Ave, 38",
+    "coordinates": {
+      "type": "Point",
+      "coordinates": [
+        71.4258,
+        51.0906
+      ]
+    }
+  },
+  "phone": "+77172551234",
+  "isOpen": true,
+  "deliveryFeeKzt": 600,
+  "minOrderKzt": 2500,
+  "avgPrepMinutes": 25,
+  "stats": {
+    "ratingAvg": 4.8,
+    "ratingCount": 412,
+    "totalOrders": 3890
+  },
+  "createdAt": "2025-11-10T09:00:00Z",
+  "updatedAt": "2026-12-20T14:30:00Z"
+}
